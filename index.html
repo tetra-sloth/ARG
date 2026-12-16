@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" bg-colo>
+
+<style>
+    table, th, td {
+        border: 1px solid green;
+    }
+
+    .clickable {cursor: pointer;}
+
+
+</style>
+
+<body style="background: #000; color: lime;">
+    <h1 align="center" style="color: whitesmoke;">Kestrel Bay Coastal Telemetry & Buoy Service</h1>
+
+    <h2>Live Reports:</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Station ID</th>
+                <th>Sector/Coordinates</th>
+                <th>Water Temp(in °C)</th>
+                <th>Tide / Swell</th>
+                <th>Power Draw</th>
+                <th>Acoustic Floor</th>
+                <th>STATUS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>KB-01</td>
+                <td>Gull Ledge (44.1690° N, 68.8942° W)</td>
+                <td>9.4 °C</td>
+                <td>+1.2 m / 0.6 m</td>
+                <td>0.38 kW</td>
+                <td>42 dB</td>
+                <td>NOMINAL</td>
+            </tr>
+            <tr>
+                <td>KB-02</td>
+                <td>Outer Channel (44.1512° N, 68.8710° W)</td>
+                <td>9.1 °C</td>
+                <td>+1.2 m / 0.8 m</td>
+                <td>0.41 kW</td>
+                <td>45 dB</td>
+                <td>NOMINAL</td>
+            </tr>
+            <tr>
+                <td>KB-03</td>
+                <td>North Breakwater (44.1821° N, 68.9104° W)</td>
+                <td>8.9 °C</td>
+                <td>+1.1 m / 1.1 m</td>
+                <td>0.39 kW</td>
+                <td>48 dB</td>
+                <td>NOMINAL</td>
+            </tr>
+            <tr class="clickable" onclick="window.location='maint/hydrolog.html'">
+                <td>KB-04</td>
+                <td>Halcyon Shoal (44.1308° N, 68.8495° W)</td>
+                <td>14.7 °C</td>
+                <td>ERR_NO_FLOAT</td>
+                <td>41.20 kW</td>
+                <td>112 dB [CLIP]</td>
+                <td style="color: #92241e;">DECOMMISSIONED (2011)</td>
+            </tr>
+        </tbody>
+    </table>
+    <footer style="color: rgb(63, 63, 63)">Kestrel Bay Port Authority — Automated Telemetry Mirror</footer>
+</body>
+<!-- TODO (R.H.): remove KB-04 row from public feed once Oakhaven finishes seabed line audit -->
+</html>
